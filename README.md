@@ -39,8 +39,14 @@ Antigravity app.
 
 ## Sign in
 
-The first time the agent uses a Callout tool, Antigravity opens a browser
-window. Sign in with your Callout account and click Allow. No account yet?
+1. In Antigravity's command-line tool, type `/plugin`, expand **callout** under
+   Installed, and choose **Sign in**. In the desktop app, open Customizations ›
+   Installed › MCP Servers and click **Authenticate** next to callout.
+2. A browser window opens. Sign in with your Callout account and click Allow.
+3. The browser shows an authorization code. Copy it and paste it back into
+   Antigravity where it asks for the code.
+
+The plugin then shows "signed in to mcp.callout.jp". No account yet?
 [Create one](https://app.callout.jp/signup); the first call is free.
 
 To disconnect, open the [Developer page](https://app.callout.jp/developer) ›

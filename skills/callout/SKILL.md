@@ -18,8 +18,10 @@ and is billed to the user's Callout account.
   something the user did not ask you to check.
 - Before the first call in a session, tell the user the number you will dial
   and what the agent will say, and wait for a yes.
-- The first tool call opens a browser sign-in with the user's Callout account.
-  If the user has no account, they can create one at https://app.callout.jp/signup.
+- The tools need the user to be signed in to Callout. If a tool call is refused
+  for lack of sign-in, tell the user to open `/plugin`, expand callout and
+  choose Sign in. If they have no account, they can create one at
+  https://app.callout.jp/signup.
 
 ## What a call needs
 
