@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "callout": {
+      "serverUrl": "https://mcp.callout.jp/mcp",
+      "timeoutSeconds": 600
+    }
+  }
+}

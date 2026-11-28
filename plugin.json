@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "callout",
+  "displayName": "Callout",
+  "version": "1.0.0",
+  "description": "Place real phone calls in Japanese or English and get back the outcome, a summary and the transcript.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Call +81 3 1234 5678 and ask whether they are open this Sunday and until what time.",
+    "Call the restaurant at +81 75 123 4567 and book a table for 2 people at 19:00 tomorrow under the name Sato. My callback number is +81 90 1234 5678.",
+    "Show me the result and transcript of my last Callout call."
+  ],
+  "author": {
+    "name": "Callout",
+    "url": "https://callout.jp"
+  },
+  "homepage": "https://callout.jp/mcp",
+  "repository": "https://github.com/susurobo/callout-antigravity-plugin",
+  "keywords": ["phone", "calls", "voice", "japanese", "telephony", "booking", "reservation"]
+}
