@@ -56,8 +56,11 @@ A call that only asks a question needs no customer details.
 
 1. `callout_create_call` starts the call and returns a `call_id` at once. The
    call runs in the background.
-2. `callout_wait_for_call_completion` with that `call_id` returns when the call
-   has ended. Calls last up to 4 minutes, or 8 minutes when extended.
+2. `callout_wait_for_call_completion` with that `call_id` returns when the
+   phone starts ringing, when the call is answered and when it has ended. While
+   `terminal` is false, tell the user in a few words where the call is and wait
+   again; `terminal` true means it has ended. Calls last up to 4 minutes, or 8
+   minutes when extended.
 3. `callout_get_call_result` gives the structured result. Read `outcome`,
    `summary` and `next_recommended_action`.
 4. `callout_get_transcript` gives what was said, when the user wants the
